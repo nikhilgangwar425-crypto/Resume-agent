@@ -1,0 +1,2 @@
+Job Title: Senior Backend Developer
+Required Skills: Python, Docker, Kubernetes, AWS, PostgreSQL, CI/CD, Redis, Go

@@ -1,0 +1,38 @@
+==================================================
+          OFFLINE AGENT SKILLS MATCH REPORT        
+==================================================
+
+Target Requirements: PostgreSQL, Redis, Kubernetes, CI/CD, Docker, AWS, Python, Go
+
+--------------------------------------------------
+
+CANDIDATE: Amit Maurya
+File: Amit_Maurya_Resume.pdf
+✅ MATCHED: Python
+❌ MISSING: PostgreSQL, Redis, Kubernetes, CI/CD, Docker, AWS, Go
+Score: 12.5%
+--------------------------------------------------
+CANDIDATE: Vishal Gangwar
+File: Python_ML_NLP_Streamlit_Resume (1).pdf
+✅ MATCHED: Python
+❌ MISSING: PostgreSQL, Redis, Kubernetes, CI/CD, Docker, AWS, Go
+Score: 12.5%
+--------------------------------------------------
+CANDIDATE: Vishal Gangwar
+File: Python_ML_NLP_Streamlit_Resume (2).pdf
+✅ MATCHED: Python
+❌ MISSING: PostgreSQL, Redis, Kubernetes, CI/CD, Docker, AWS, Go
+Score: 12.5%
+--------------------------------------------------
+CANDIDATE: Vishal Gangwar
+File: Python_ML_NLP_Streamlit_Resume.pdf
+✅ MATCHED: Python
+❌ MISSING: PostgreSQL, Redis, Kubernetes, CI/CD, Docker, AWS, Go
+Score: 12.5%
+--------------------------------------------------
+CANDIDATE: V i s h a l  G a n g w a r
+File: vishal_cv-1.pdf
+✅ MATCHED: 
+❌ MISSING: PostgreSQL, Redis, Kubernetes, CI/CD, Docker, AWS, Python, Go
+Score: 0.0%
+--------------------------------------------------
